@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Completed Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans&amp;family=Yeseva+One&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="page">
+    <main>
+        <section class="projects" aria-labelledby="projects-title" aria-roledescription="carousel">
+            <div class="projects__layout">
+                <header class="projects__intro">
+                    <h1 class="projects__title" id="projects-title">Completed<br>projects</h1>
+                    <p class="projects__description">
+                        Only a small part of the work performed by our company is presented
+                        on the site. For 14 years on in the construction<br>
+                        market we have made happy more than 1000 families
+                    </p>
+                </header>
+
+                <nav class="projects__links" aria-label="Choose a project"></nav>
+                <div class="projects__photos"></div>
+
+                <div class="projects__controls">
+                    <button class="projects__arrow projects__arrow--prev" type="button" aria-label="Previous project">
+                        <svg width="42" height="14" viewBox="0 0 42 14" aria-hidden="true">
+                            <path d="M42 7H1M7 1L1 7l6 6"/>
+                        </svg>
+                    </button>
+                    <div class="projects__dots"></div>
+                    <button class="projects__arrow projects__arrow--next" type="button" aria-label="Next project">
+                        <svg width="42" height="14" viewBox="0 0 42 14" aria-hidden="true">
+                            <path d="M0 7h41M35 1l6 6-6 6"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <dl class="projects__details" aria-live="polite" aria-atomic="true">
+                    <div>
+                        <dt>City:</dt>
+                        <dd class="projects__city"></dd>
+                    </div>
+                    <div>
+                        <dt>Apartment area:</dt>
+                        <dd class="projects__area"></dd>
+                    </div>
+                    <div>
+                        <dt>Repair time:</dt>
+                        <dd class="projects__time"></dd>
+                    </div>
+                    <div>
+                        <dt>Repair cost:</dt>
+                        <dd class="projects__cost"></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
